@@ -2,5 +2,5 @@ Welcome to the LanManager wiki!
 
 [[Maxxes Notes]]
 
-[[DataOctopus]]
+[[DataOctopus|What data do we want to collect]]
 
