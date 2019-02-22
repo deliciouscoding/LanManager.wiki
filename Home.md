@@ -4,3 +4,4 @@ Welcome to the LanManager wiki!
 
 [[What data do we want to collect|DataOctopus]]
 
+[[Components]]
